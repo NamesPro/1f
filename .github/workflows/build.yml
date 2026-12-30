@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   build:
-    runs-on: [self-hosted, terminus-ios]
+    runs-on: macos-latest
     timeout-minutes: 20
 
     steps:
